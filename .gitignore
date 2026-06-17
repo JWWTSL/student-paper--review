@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# 评审产出（不上传具体学生论文及评审结果）
+分析报告/
+*.docx
+*.xlsx
+~$*.docx
+~$*.xlsx
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# 临时文件
+_*.pdf
+_*.png
+_*.jpg
+_img/
+_images_check/
